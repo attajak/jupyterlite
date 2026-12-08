@@ -1,5 +1,5 @@
 # Core modules (mandatory)
-jupyterlite-core==0.8.7
+jupyterlite-core==0.8.8
 jupyterlab~=4.6.7
 notebook~=7.6.6
 
